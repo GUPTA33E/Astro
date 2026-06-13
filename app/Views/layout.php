@@ -59,7 +59,7 @@
                             </a>
                             <ul class="dropdown-menu" aria-labelledby="userMenu">
                                 <li><a class="dropdown-item" href="/profile">Profile</a></li>
-                                <li><a class="dropdown-item" href="/subscriptions">Subscriptions</a></li>
+                                <li><a class="dropdown-item" href="/payment/subscription">Subscriptions</a></li>
                                 <li><hr class="dropdown-divider"></li>
                                 <li><a class="dropdown-item" href="/logout">Logout</a></li>
                             </ul>
@@ -99,9 +99,9 @@
                     <h5>Quick Links</h5>
                     <ul class="list-unstyled">
                         <li><a href="/" class="text-light-50">Home</a></li>
-                        <li><a href="/about" class="text-light-50">About Us</a></li>
-                        <li><a href="/privacy" class="text-light-50">Privacy Policy</a></li>
-                        <li><a href="/terms" class="text-light-50">Terms of Service</a></li>
+                        <li><a href="/horoscope" class="text-light-50">Horoscope</a></li>
+                        <li><a href="/kundli" class="text-light-50">Kundli</a></li>
+                        <li><a href="/consultations" class="text-light-50">Consultations</a></li>
                     </ul>
                 </div>
                 <div class="col-md-3">
